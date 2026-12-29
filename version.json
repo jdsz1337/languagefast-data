@@ -5,7 +5,7 @@
       "url": "https://jdsz1337.github.io/languagefast-data/cat_beruf.zip"
     },
     "cat_divers": {
-      "version": 21,
+      "version": 22,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_divers.zip"
     },
     "cat_essen": {
@@ -21,7 +21,7 @@
       "url": "https://jdsz1337.github.io/languagefast-data/cat_kunst.zip"
     },
     "cat_mensch": {
-      "version": 21,
+      "version": 22,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_mensch.zip"
     },
     "cat_natur": {
@@ -49,7 +49,7 @@
       "url": "https://jdsz1337.github.io/languagefast-data/cat_wohnen.zip"
     },
     "cat_dialects": {
-      "version": 1,
+      "version": 2,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_dialects.zip"
     }
   }
