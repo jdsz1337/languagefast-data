@@ -1,92 +1,56 @@
 {
-  "meta": {
-    "last_updated": "2026-10-23",
-    "total_size_mb": 126.5
-  },
   "packages": {
     "cat_beruf": {
       "version": 19,
-      "filename": "cat_beruf.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_beruf.zip",
-      "size_bytes": 10895304,
-      "size_display": "10.9 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_beruf.zip"
     },
     "cat_divers": {
-      "version": 19,
-      "filename": "cat_divers.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_divers.zip",
-      "size_bytes": 10162882,
-      "size_display": "10.2 MB"
+      "version": 21,
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_divers.zip"
     },
     "cat_essen": {
       "version": 19,
-      "filename": "cat_essen.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_essen.zip",
-      "size_bytes": 9816669,
-      "size_display": "9.8 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_essen.zip"
     },
     "cat_gesund": {
       "version": 19,
-      "filename": "cat_gesund.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_gesund.zip",
-      "size_bytes": 13604768,
-      "size_display": "13.6 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_gesund.zip"
     },
     "cat_kunst": {
       "version": 19,
-      "filename": "cat_kunst.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_kunst.zip",
-      "size_bytes": 10891635,
-      "size_display": "10.9 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_kunst.zip"
     },
     "cat_mensch": {
-      "version": 19,
-      "filename": "cat_mensch.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_mensch.zip",
-      "size_bytes": 13722128,
-      "size_display": "13.7 MB"
+      "version": 21,
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_mensch.zip"
     },
     "cat_natur": {
       "version": 19,
-      "filename": "cat_natur.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_natur.zip",
-      "size_bytes": 10434194,
-      "size_display": "10.4 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_natur.zip"
     },
     "cat_redew": {
       "version": 19,
-      "filename": "cat_redew.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_redew.zip",
-      "size_bytes": 7031466,
-      "size_display": "7.0 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_redew.zip"
     },
     "cat_reisen": {
       "version": 19,
-      "filename": "cat_reisen.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_reisen.zip",
-      "size_bytes": 15105368,
-      "size_display": "15.1 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_reisen.zip"
     },
     "cat_tech": {
       "version": 19,
-      "filename": "cat_tech.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_tech.zip",
-      "size_bytes": 10290281,
-      "size_display": "10.3 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_tech.zip"
     },
     "cat_survival": {
       "version": 19,
-      "filename": "cat_survival.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_survival.zip",
-      "size_bytes": 4361977,
-      "size_display": "4.4 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_survival.zip"
     },
     "cat_wohnen": {
       "version": 19,
-      "filename": "cat_wohnen.zip",
-      "url": "https://jdsz1337.github.io/languagefast-data/cat_wohnen.zip",
-      "size_bytes": 10217511,
-      "size_display": "10.2 MB"
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_wohnen.zip"
+    },
+    "cat_dialects": {
+      "version": 1,
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_dialects.zip"
     }
   }
 }
