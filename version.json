@@ -1,7 +1,7 @@
 {
   "packages": {
     "cat_beruf": {
-      "version": 19,
+      "version": 20,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_beruf.zip"
     },
     "cat_divers": {
@@ -9,7 +9,7 @@
       "url": "https://jdsz1337.github.io/languagefast-data/cat_divers.zip"
     },
     "cat_essen": {
-      "version": 19,
+      "version": 20,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_essen.zip"
     },
     "cat_gesund": {
@@ -17,15 +17,15 @@
       "url": "https://jdsz1337.github.io/languagefast-data/cat_gesund.zip"
     },
     "cat_kunst": {
-      "version": 19,
+      "version": 20,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_kunst.zip"
     },
     "cat_mensch": {
-      "version": 22,
+      "version": 21,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_mensch.zip"
     },
     "cat_natur": {
-      "version": 19,
+      "version": 20,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_natur.zip"
     },
     "cat_redew": {
@@ -37,7 +37,7 @@
       "url": "https://jdsz1337.github.io/languagefast-data/cat_reisen.zip"
     },
     "cat_tech": {
-      "version": 19,
+      "version": 20,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_tech.zip"
     },
     "cat_survival": {
@@ -45,12 +45,16 @@
       "url": "https://jdsz1337.github.io/languagefast-data/cat_survival.zip"
     },
     "cat_wohnen": {
-      "version": 19,
+      "version": 20,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_wohnen.zip"
     },
     "cat_dialects": {
       "version": 2,
       "url": "https://jdsz1337.github.io/languagefast-data/cat_dialects.zip"
+    },
+    "cat_community": {
+      "version": 2,
+      "url": "https://jdsz1337.github.io/languagefast-data/cat_community.zip"
     }
   }
 }
